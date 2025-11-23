@@ -1,0 +1,28 @@
+
+<div class="slide">
+<h3>Shop Flowers</h3>
+
+   <div class="flex">
+  
+        <div  *ngFor="let ff of flowers" class="fl">
+          
+                  <a 
+    routerLink="/flower"
+    [queryParams] ="{
+        name: ff.name,
+        price: ff.price,
+        img: ff.imgurl
+    }"  class="btn ">
+        
+          <img [src]="ff.imgurl" alt="">
+          <h2>{{ff.name}}</h2>
+          <p><i>$75.50</i> ${{ff.price}}</p>
+           
+    
+          </a>
+          </div>
+          </div>
+
+
+
+          </div>

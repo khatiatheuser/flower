@@ -1,0 +1,85 @@
+ 
+ 
+ 
+ 
+ .flex{
+      justify-content: center;
+      display: flex;
+          flex-wrap: wrap ;
+      align-items: center;
+  
+      padding-left: 80px;
+      padding-right: 80px;
+      padding-bottom: 90px;
+     
+      gap: 40px;
+   
+      .fl{
+              padding-top: 9px;
+
+
+     padding-bottom: 9px;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+
+        h2{
+         
+         
+             font-weight: 400;
+             font-size: 20px;
+letter-spacing: 1px;
+            font-family: "Noto Serif", serif;
+  font-optical-sizing: auto;
+        }
+
+        p{
+            font-weight: 400;
+             font-size: 18px;
+            font-family: "Noto Serif", serif;
+  font-optical-sizing: auto;
+  color: #79253D;
+        }
+
+        i{
+          text-decoration: line-through;
+          
+        }
+      }
+    }
+
+
+        h3{
+      padding-top: 90px;
+        color: #79253D;
+        font-size: 45px;
+        padding-bottom: 79px;
+text-align: center;
+font-weight: 400;
+letter-spacing: 1px;
+            font-family: "Noto Serif", serif;
+  font-optical-sizing: auto;
+    }
+
+
+   .slide{
+      opacity: 0;
+}
+
+
+.slide{
+    animation: globalFadeIn 1.2s cubic-bezier(0.25, 0.1, 0.25, 1) forwards;
+    animation-delay: 0.35s; /* slightly longer delay */
+}
+
+@keyframes globalFadeIn {
+    0% {
+        opacity: 0;
+    }
+    60% {
+        opacity: 0.85; /* smooth soft fade */
+    }
+    100% {
+        opacity: 1;
+    }
+}

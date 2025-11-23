@@ -1,0 +1,10 @@
+<div>
+    <p>Valentine’s Day Promotions <a routerLink="shop">Shop Now</a> <i
+         class="fa-regular fa-heart"
+         [ngClass]="{
+            'up': !isactive,
+            'down': isactive
+         }"
+         (click)="heart()"
+        ></i></p>
+</div>

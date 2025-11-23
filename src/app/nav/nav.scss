@@ -1,0 +1,125 @@
+.some {
+    color: #79253D !important;
+}
+#menu-toggle {
+    display: none;
+}
+
+
+.nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-family: "Mulish", sans-serif;
+    padding: 8px;
+    color: black;
+    border: 1px solid rgba(0, 0, 0, 0.116);
+    position: relative;
+
+ 
+}
+
+.nav .v {
+    display: flex;
+    align-items: center;
+    font-family: "Noto Serif", serif;
+    font-size: 19px;
+    color: #79253D;
+}
+.nav .v img {
+    width: 50px;
+    margin-right: 8px;
+}
+.desktop-nav {
+    padding-right: 120px !important;
+}
+
+.desktop-nav ul {
+    display: flex;
+    gap: 46px;
+    list-style: none;
+}
+.desktop-nav ul li a {
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+}
+
+
+
+.nav1 {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+    padding-right: 25px;
+    font-size: 18px;
+    font-weight: 300;
+}
+.nav1 i {
+    color: #79253D;
+}
+
+ .side-menu {
+    display: none;
+ }
+
+.hamburger {
+    display: none;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+
+@media (max-width: 850px) {
+
+   
+    .desktop-nav {
+        display: none;
+    }
+    .nav1 {
+        display: none;
+    }
+
+ 
+    .hamburger {
+        display: block;
+    }
+  .side-menu {
+        display: block;
+        position: fixed;
+  z-index: 999;
+   font-family: "Noto Serif", serif;
+        top: 0;
+        left: 0;
+        width: 230px;
+        height: 100vh;
+       background-color:#F4F2EC;
+        padding-top: 80px;
+        box-shadow: 2px 0 15px rgba(0,0,0,0.2);
+
+        transform: translateX(-260px);
+        transition: 0.4s ease;
+    }
+
+    .side-menu ul {
+        list-style: none;
+        padding-left: 25px;
+    }
+    .side-menu ul li {
+        margin: 20px 0;
+    }
+    .side-menu ul li a {
+        color: black;
+        font-size: 20px;
+        text-decoration: none;
+    }
+
+  .v{
+    h1{
+        font-size: 20px;
+    }
+  }
+    #menu-toggle:checked ~ .side-menu {
+        transform: translateX(0);
+    }
+}

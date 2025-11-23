@@ -1,0 +1,38 @@
+div{
+    background-color: #79253D;
+   
+     font-family: "Mulish", sans-serif;
+  font-optical-sizing: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 13px;
+  font-weight: 800;
+  color: white;
+  font-size: 17px;
+  a{
+    text-decoration: underline;
+    color: white;
+  }
+
+  i{
+    padding-left: 10px;
+    cursor: pointer;
+  
+  }
+   
+.up {
+  color: #ebce2f;
+  font-weight: 900;
+}
+}
+
+
+@media (max-width: 850px) {
+div{
+  
+  
+  font-size: 14px;
+}
+
+}
