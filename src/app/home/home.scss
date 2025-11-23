@@ -253,10 +253,13 @@ letter-spacing: 1px;
 @media (max-width: 850px) {
 
  .we{
-
- 
-  background-size: contain;
-
+  width: 100%;
+  height: 100vh; 
+  background-image: url("https://static.wixstatic.com/media/c837a6_e388daae60224eb5905669d06ea5a017~mv2.jpg/v1/fill/w_1096,h_660,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/c837a6_e388daae60224eb5905669d06ea5a017~mv2.jpg");
+  background-repeat: no-repeat;
+  background-position:100%;
+  background-size: cover;
+  background-attachment: fixed;
  
 
   h1{
@@ -301,10 +304,6 @@ letter-spacing: 1px;
   padding: 13px !important;
   width: 100px;
  }
-.back{
-   
-  background-size: contain;
-}
 
 }
  
